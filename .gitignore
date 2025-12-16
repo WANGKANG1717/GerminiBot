@@ -1,0 +1,45 @@
+# Logs
+logs/
+log/
+*.log
+.cache
+
+# Node.js
+node_modules/
+dist/
+build/
+target/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Python
+.venv/
+venv/
+env/
+build/
+*.pyc
+__pycache__/
+out/
+images/
+*.spec
+*.xml
+*.properties
+*.db
+tmp*
+*.tmp
+*.ini
+
+# Yarn
+.yarn/
+
+# Distribution / packaging
+develop-eggs/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+other
